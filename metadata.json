@@ -1,0 +1,10 @@
+{
+  "name": "Ceylon Royal Travels",
+  "description": "A luxury travel companion for exploring the exquisite heritage of Sri Lanka with AI-powered itinerary planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
